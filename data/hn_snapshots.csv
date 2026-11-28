@@ -39959,3 +39959,33 @@ story_id,title,link,points,comments,scraped_at
 50650253,Sydney Fire Ant Infestation,https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812,97,61,2026-11-28T17:54:06.319127+00:00
 50677861,Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run,https://github.com/RiccardoSottini/AffrescoUI,53,46,2026-11-28T17:54:06.319127+00:00
 50628391,Swapping Jolt's sorted collections to a B+tree,https://yogthos.net/posts/2026-11-23-b+trees.html,25,5,2026-11-28T17:54:06.319127+00:00
+50681616,Show HN: I made a tiny live replica of SFO,https://tinysfo.com/,177,64,2026-11-28T23:13:56.303512+00:00
+50676723,Audible removes download option for purchased audiobooks,https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks,959,394,2026-11-28T23:13:56.303512+00:00
+50682659,PocketBase has moved off GitHub,https://github.com/pocketbase/pocketbase/issues/7872,29,13,2026-11-28T23:13:56.303512+00:00
+50679708,Computer Disease (2020),https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/,172,63,2026-11-28T23:13:56.303512+00:00
+50676390,Does Task Framing Change How Claude Code Works? A Preliminary Study,https://xinyadu.github.io/blog/claude-code-sabotage.html,876,326,2026-11-28T23:13:56.303512+00:00
+50680175,"M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive,134,67,2026-11-28T23:13:56.303512+00:00
+50678901,Silently degrading the model's capabilities is sabotage,https://twitter.com/TimSweeneyEpic/status/2126682647862862063,527,200,2026-11-28T23:13:56.303512+00:00
+50658063,What Changes When You Upgrade from PostgreSQL 18 to 19,https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18,32,2,2026-11-28T23:13:56.303512+00:00
+50681509,"Gmail ""Send as"" ends January 2027",https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing,192,145,2026-11-28T23:13:56.303512+00:00
+50681474,Language Modeling Is Compression [pdf],https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf,46,9,2026-11-28T23:13:56.303512+00:00
+50637487,"Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive,55,20,2026-11-28T23:13:56.303512+00:00
+50682432,"Show HN: Venndetta, daily Venn diagram puzzles about real-world data",https://trost.co/venndetta/,18,13,2026-11-28T23:13:56.303512+00:00
+50676752,GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims,https://malspark.com/blog/malicious-gguf-models-hugging-face/,241,75,2026-11-28T23:13:56.303512+00:00
+50681878,Werner Vogels' Tech predictions for 2027 and beyond,https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html,12,9,2026-11-28T23:13:56.303512+00:00
+50680411,Show HN: Pippin – Message your agents from any device,https://pippin.chat,8,0,2026-11-28T23:13:56.303512+00:00
+50642567,Tilapia are multi-jawed monsters,https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/,13,0,2026-11-28T23:13:56.303512+00:00
+50674452,Moratorium,https://www-cs-faculty.stanford.edu/~knuth/moratorium.html,534,362,2026-11-28T23:13:56.303512+00:00
+50678273,Physics Breakthrough Simulator,https://pages.ethanmdavidson.com/ai-physics-breakthrough,144,56,2026-11-28T23:13:56.303512+00:00
+50676672,Farewell,https://github.com/p-e-w/heretic/issues/601,977,393,2026-11-28T23:13:56.303512+00:00
+50647801,Rødhals Man: a life at the end of the Mesolithic world,https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13,17,3,2026-11-28T23:13:56.303512+00:00
+50676199,Diablo II,https://www.filfre.net/2026/11/diablo-ii/,231,90,2026-11-28T23:13:56.303512+00:00
+50674218,"Unkernel: Real Linux kernel, compiled to WebAssembly",https://unkernel.dev,566,155,2026-11-28T23:13:56.303512+00:00
+50682041,Connect to a livestream and make a robot toss balls,https://balltoss.comma.ai/,10,1,2026-11-28T23:13:56.303512+00:00
+50677861,Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run,https://github.com/RiccardoSottini/AffrescoUI,87,72,2026-11-28T23:13:56.303512+00:00
+50644301,How Old Electromechanical Pinball Machines Work,https://how-old-pinball-machines-work.mattmakai.com/,54,15,2026-11-28T23:13:56.303512+00:00
+50632052,"Loom seamlessly combines weaving, knitting and braiding",https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding,270,40,2026-11-28T23:13:56.303512+00:00
+50672992,Civet: TypeScript superset that favors more types and less typing,https://github.com/DanielXMoore/Civet,44,36,2026-11-28T23:13:56.303512+00:00
+50672565,Google's DeepCrossAttention achieves comparable model quality up to 3x faster,https://research.google/blog/supercharging-transformer-residual-connections/,587,201,2026-11-28T23:13:56.303512+00:00
+50682132,"Show HN: Archive95, an independent archive of the early web",https://archive95.net/,5,0,2026-11-28T23:13:56.303512+00:00
+50677091,Show HN: Luciole Mono – terminal font designed for legibility,https://scriptor-pro.github.io/luciole-mono/,143,53,2026-11-28T23:13:56.303512+00:00
