@@ -40019,3 +40019,33 @@ story_id,title,link,points,comments,scraped_at
 50681474,Language Modeling Is Compression [pdf],https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf,80,16,2026-11-29T03:52:17.418700+00:00
 50678273,Physics Breakthrough Simulator,https://pages.ethanmdavidson.com/ai-physics-breakthrough,168,62,2026-11-29T03:52:17.418700+00:00
 50680411,Show HN: Pippin – Message your agents from any device,https://pippin.chat,29,21,2026-11-29T03:52:17.418700+00:00
+50686688,"Google Antigravity ACP using ""custom-agent"" consumes 4x quota per token",https://github.com/google-antigravity/antigravity-cli/issues/1890,125,39,2026-11-29T12:52:03.244036+00:00
+50685643,"FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",https://arxiv.org/abs/2609.37693,127,41,2026-11-29T12:52:03.244036+00:00
+50686093,'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail,https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail,204,111,2026-11-29T12:52:03.244036+00:00
+50684400,Attention Kmart shoppers – music played over the store PA,https://www.attentionshoppers.net/,341,91,2026-11-29T12:52:03.244036+00:00
+50652028,Vernor Vinge: The curse of the mummy's tomb (1992),https://akkartik.name/post/straumli,29,3,2026-11-29T12:52:03.244036+00:00
+50686078,Get a Cable Modem Go to Jail (1999),http://telecom.csail.mit.edu/judy-sammel.html,51,10,2026-11-29T12:52:03.244036+00:00
+50629853,The M-Vave FM-1 FM Synthesizer and the Success of Open Source,https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source,81,51,2026-11-29T12:52:03.244036+00:00
+50683972,Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan,https://adamgreenough.net/blog/wordpress-php-versions/,174,75,2026-11-29T12:52:03.244036+00:00
+50641990,Optimizing Rustc's next trait solver,https://donsz.nl/blog/optimizing-rustcs-next-trait-solver,161,15,2026-11-29T12:52:03.244036+00:00
+50682659,PocketBase has moved off GitHub,https://github.com/pocketbase/pocketbase/issues/7872,351,162,2026-11-29T12:52:03.244036+00:00
+50681616,Show HN: I made a tiny live replica of SFO,https://tinysfo.com/,492,149,2026-11-29T12:52:03.244036+00:00
+50681509,"Gmail ""Send as"" ends January 2027",https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing,480,262,2026-11-29T12:52:03.244036+00:00
+50686603,Domes,https://www.shelterpub.com/domes,9,1,2026-11-29T12:52:03.244036+00:00
+50685334,Beating Floating Point at Its Own Game: Posit Arithmetic [pdf],http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf,62,22,2026-11-29T12:52:03.244036+00:00
+50678901,Silently degrading the model's capabilities is sabotage,https://twitter.com/TimSweeneyEpic/status/2126682647862862063,898,354,2026-11-29T12:52:03.244036+00:00
+50646798,"Guitar Hero, but for Hand Bells",https://dingdonghero.com,47,8,2026-11-29T12:52:03.244036+00:00
+50676723,Audible removes download option for purchased audiobooks,https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks,1378,515,2026-11-29T12:52:03.244036+00:00
+50679708,Computer Disease (2020),https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/,245,99,2026-11-29T12:52:03.244036+00:00
+50685105,Show HN: RK3588 QEMU emulator running unmodified Armbian images,https://github.com/petabyt/clanker-rkqemu,42,15,2026-11-29T12:52:03.244036+00:00
+50682381,The importance of understanding what the fuck is going on,https://blog.jsbarretto.com/post/understanding,453,317,2026-11-29T12:52:03.244036+00:00
+50655792,How the Graphs Get Made,https://www.graphsaboutreligion.com/p/how-the-graphs-get-made,4,0,2026-11-29T12:52:03.244036+00:00
+50644839,The Engineering of Smartphone Cameras,https://www.pencilofrays.com/smartphone-lens/,55,25,2026-11-29T12:52:03.244036+00:00
+50684792,Hacker Laws,https://github.com/dwmkerr/hacker-laws,65,9,2026-11-29T12:52:03.244036+00:00
+50636799,The Rise of Low Precision Floating Point,https://arxiv.org/abs/2611.00301,48,17,2026-11-29T12:52:03.244036+00:00
+50683565,Lua as a Query Language,https://remy.wang/blog/lua-ql.html,86,18,2026-11-29T12:52:03.244036+00:00
+50651289,Doug Lea's Malloc,https://gee.cs.oswego.edu/dl/html/malloc.html,45,23,2026-11-29T12:52:03.244036+00:00
+50658063,What Changes When You Upgrade from PostgreSQL 18 to 19,https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18,119,37,2026-11-29T12:52:03.244036+00:00
+50637487,"Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive,120,42,2026-11-29T12:52:03.244036+00:00
+50659844,Conductive Dyes Could Turn Hair into EEG Electrodes,https://spectrum.ieee.org/hair-dye-eeg-electroencephalography,63,16,2026-11-29T12:52:03.244036+00:00
+50642567,Tilapia are multi-jawed monsters,https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/,99,32,2026-11-29T12:52:03.244036+00:00
