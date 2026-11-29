@@ -39989,3 +39989,33 @@ story_id,title,link,points,comments,scraped_at
 50672565,Google's DeepCrossAttention achieves comparable model quality up to 3x faster,https://research.google/blog/supercharging-transformer-residual-connections/,587,201,2026-11-28T23:13:56.303512+00:00
 50682132,"Show HN: Archive95, an independent archive of the early web",https://archive95.net/,5,0,2026-11-28T23:13:56.303512+00:00
 50677091,Show HN: Luciole Mono – terminal font designed for legibility,https://scriptor-pro.github.io/luciole-mono/,143,53,2026-11-28T23:13:56.303512+00:00
+50682659,PocketBase has moved off GitHub,https://github.com/pocketbase/pocketbase/issues/7872,232,96,2026-11-29T03:52:17.418700+00:00
+50676723,Audible removes download option for purchased audiobooks,https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks,1192,455,2026-11-29T03:52:17.418700+00:00
+50682381,The importance of understanding what the fuck is going on,https://blog.jsbarretto.com/post/understanding,180,96,2026-11-29T03:52:17.418700+00:00
+50681616,Show HN: I made a tiny live replica of SFO,https://tinysfo.com/,343,111,2026-11-29T03:52:17.418700+00:00
+50684400,Attention Kmart shoppers – music played over the store PA,https://www.attentionshoppers.net/,21,6,2026-11-29T03:52:17.418700+00:00
+50641990,Optimizing Rustc's next trait solver,https://donsz.nl/blog/optimizing-rustcs-next-trait-solver,16,0,2026-11-29T03:52:17.418700+00:00
+50681509,"Gmail ""Send as"" ends January 2027",https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing,321,195,2026-11-29T03:52:17.418700+00:00
+50683565,Lua as a Query Language,https://remy.wang/blog/lua-ql.html,41,11,2026-11-29T03:52:17.418700+00:00
+50676390,Does Task Framing Change How Claude Code Works? A Preliminary Study,https://xinyadu.github.io/blog/claude-code-sabotage.html,936,362,2026-11-29T03:52:17.418700+00:00
+50679708,Computer Disease (2020),https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/,212,82,2026-11-29T03:52:17.418700+00:00
+50678901,Silently degrading the model's capabilities is sabotage,https://twitter.com/TimSweeneyEpic/status/2126682647862862063,705,286,2026-11-29T03:52:17.418700+00:00
+50682897,"Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",https://github.com/Zabaca/peat,49,8,2026-11-29T03:52:17.418700+00:00
+50680175,"M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive,169,101,2026-11-29T03:52:17.418700+00:00
+50682132,"Show HN: Archive95, an independent archive of the early web",https://archive95.net/,74,11,2026-11-29T03:52:17.418700+00:00
+50651289,Doug Lea's Malloc,https://gee.cs.oswego.edu/dl/html/malloc.html,6,1,2026-11-29T03:52:17.418700+00:00
+50642567,Tilapia are multi-jawed monsters,https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/,63,11,2026-11-29T03:52:17.418700+00:00
+50659844,Conductive Dyes Could Turn Hair into EEG Electrodes,https://spectrum.ieee.org/hair-dye-eeg-electroencephalography,28,3,2026-11-29T03:52:17.418700+00:00
+50654369,"A World of Maps, Folded Flat",https://www.chartography.net/p/a-world-of-maps-folded-flat,15,2,2026-11-29T03:52:17.418700+00:00
+50676752,GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims,https://malspark.com/blog/malicious-gguf-models-hugging-face/,281,89,2026-11-29T03:52:17.418700+00:00
+50658063,What Changes When You Upgrade from PostgreSQL 18 to 19,https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18,69,9,2026-11-29T03:52:17.418700+00:00
+50637487,"Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive,90,34,2026-11-29T03:52:17.418700+00:00
+50681878,Werner Vogels' Tech predictions for 2027 and beyond,https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html,60,25,2026-11-29T03:52:17.418700+00:00
+50682432,"Show HN: Venndetta, daily Venn diagram puzzles about real-world data",https://trost.co/venndetta/,39,19,2026-11-29T03:52:17.418700+00:00
+50683972,Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan,https://adamgreenough.net/blog/wordpress-php-versions/,7,0,2026-11-29T03:52:17.418700+00:00
+50683882,Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter,https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797,51,33,2026-11-29T03:52:17.418700+00:00
+50676199,Diablo II,https://www.filfre.net/2026/11/diablo-ii/,269,98,2026-11-29T03:52:17.418700+00:00
+50676672,Farewell,https://github.com/p-e-w/heretic/issues/601,1059,418,2026-11-29T03:52:17.418700+00:00
+50681474,Language Modeling Is Compression [pdf],https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf,80,16,2026-11-29T03:52:17.418700+00:00
+50678273,Physics Breakthrough Simulator,https://pages.ethanmdavidson.com/ai-physics-breakthrough,168,62,2026-11-29T03:52:17.418700+00:00
+50680411,Show HN: Pippin – Message your agents from any device,https://pippin.chat,29,21,2026-11-29T03:52:17.418700+00:00
