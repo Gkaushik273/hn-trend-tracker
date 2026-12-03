@@ -40229,3 +40229,33 @@ story_id,title,link,points,comments,scraped_at
 50690132,Show HN: Learn Japanese kanji by understanding their parts,https://p.migdal.pl/kanly/,166,68,2026-12-02T17:11:21.092748+00:00
 50721509,Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers,https://www.microcontroland.org/en/projet.html,117,29,2026-12-02T17:11:21.092748+00:00
 50717029,Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses,https://www.requesty.ai/blog/claude-5-minute-prompt-cache,446,198,2026-12-02T17:11:21.092748+00:00
+50749376,Prelude 9B open European model,https://openeurollm.eu/blog/prelude-announcement,241,35,2026-12-03T18:59:01.575219+00:00
+50748433,Laravel for COBOL,https://github.com/pihedy/laravel-cobol,210,84,2026-12-03T18:59:01.575219+00:00
+50748168,How Far Behind Are Open-Weight Models?,https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html,205,153,2026-12-03T18:59:01.575219+00:00
+50747624,Introducing MiniMax M4,https://github.com/MiniMax-AI/MiniMax-M4,233,76,2026-12-03T18:59:01.575219+00:00
+50744609,Cloudflare will be fully post-quantum in 2027,https://blog.cloudflare.com/project-quantum-leap/,602,315,2026-12-03T18:59:01.575219+00:00
+50749139,Rex is now available to everyone,https://www.superlogical.com/updates/rex-available-to-everyone,147,63,2026-12-03T18:59:01.575219+00:00
+50750276,Post-quantum key exchange in Tailscale v1.106,https://tailscale.com/blog/pqc-key-exchange,28,1,2026-12-03T18:59:01.575219+00:00
+50736311,Launching S3 Wormhole,https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html,75,14,2026-12-03T18:59:01.575219+00:00
+50713045,Steller's sea cow: First historical extinction of a marine mammal at human hands,https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html,85,21,2026-12-03T18:59:01.575219+00:00
+50702816,This Lady Is Hitting Every Shop in NYC (2024),https://annekadet.substack.com/p/locavore,41,6,2026-12-03T18:59:01.575219+00:00
+50746009,"Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",https://github.com/giovantenne/nixorium,77,29,2026-12-03T18:59:01.575219+00:00
+50745638,What Could Object Pascal Look Like in 2030?,https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/,29,13,2026-12-03T18:59:01.575219+00:00
+50736151,Man Hooks Up His 1994 Jeep Cherokee to ChatGPT,https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding,19,7,2026-12-03T18:59:01.575219+00:00
+50706368,"Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",https://playground.archlang.uk/,124,36,2026-12-03T18:59:01.575219+00:00
+50744748,I wish we’d stop talking about how we’re going to cure cancer,https://www.science.org/content/blog-post/stop-it-just-stop-it,1099,643,2026-12-03T18:59:01.575219+00:00
+50746447,Bayer's 'Feed a Bee' campaign was used to fight bee protections,https://www.grilled.media/feed-a-bee/,394,129,2026-12-03T18:59:01.575219+00:00
+50745210,Transferring Human Thoughts into Qwen,https://ruxytrace.com/research/thought-transfer/,146,78,2026-12-03T18:59:01.575219+00:00
+50742477,Anatomy of an AI Kill Chain,https://ai-killchain.airwars.org,497,355,2026-12-03T18:59:01.575219+00:00
+50742379,"Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",https://github.com/welcome-to-the-sunny-side/misa77/tree/main,222,68,2026-12-03T18:59:01.575219+00:00
+50749455,Rex is now publicly available,https://www.superlogical.com/rex,13,2,2026-12-03T18:59:01.575219+00:00
+50745806,"Mistral Crash Dynamics, aka Crashtral",https://mistral.ai/news/mistral-crash-dynamics/,48,1,2026-12-03T18:59:01.575219+00:00
+50747415,Adobe Acrobat Pro 2020 perpetual license no longer supported,https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778,166,102,2026-12-03T18:59:01.575219+00:00
+50749819,Goldman Sachs is seeing the first signs of AI taking American jobs,https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html,33,12,2026-12-03T18:59:01.575219+00:00
+50706875,Show HN: Simulating a 1975 dungeon board game to fix its class balance,https://github.com/someben/dungeon-bang,94,33,2026-12-03T18:59:01.575219+00:00
+50747906,Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps,https://github.com/parterburn/even-more-gestures,5,2,2026-12-03T18:59:01.575219+00:00
+50730738,NSA advises immediate transition to post-quantum cryptography,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,2641,1257,2026-12-03T18:59:01.575219+00:00
+50736409,Sift: The Lisp formatter I kept trying to write (+lint and LSP),https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/,24,29,2026-12-03T18:59:01.575219+00:00
+50741799,Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again,https://jiga.io/about-us/,0,0,2026-12-03T18:59:01.575219+00:00
+50731995,We moved 1.7 TB off pgvector to our own Rust search engine,https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector,40,22,2026-12-03T18:59:01.575219+00:00
+50740535,Agent harnesses need their eBPF,https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/,264,75,2026-12-03T18:59:01.575219+00:00
