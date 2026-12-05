@@ -40379,3 +40379,33 @@ story_id,title,link,points,comments,scraped_at
 50767100,I just heard from a reliable source that ECC P-256 was broken,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,423,187,2026-12-05T09:39:37.691628+00:00
 50739109,Boris and Tibo: Silicon Valley Embraces the Franchise Player,https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html,36,15,2026-12-05T09:39:37.691628+00:00
 50764457,Open Source Volumetric Capture,https://ritmps.github.io/chumps/,159,2,2026-12-05T09:39:37.691628+00:00
+50775641,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,199,156,2026-12-05T18:34:45.274476+00:00
+50772977,"OpenSSH: ""switch default key type generated to ECDSA NISTP384""",https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8,352,157,2026-12-05T18:34:45.274476+00:00
+50774578,Mistral Vibe: The coding agent for chonky codebases,https://mistral.ai/products/vibe/,114,39,2026-12-05T18:34:45.274476+00:00
+50770970,Google Play Integrity locks out alternative operating systems,https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems,634,285,2026-12-05T18:34:45.274476+00:00
+50773224,Why not rewrite ESLint in Rust?,https://github.com/eslint/eslint/discussions/21626,139,129,2026-12-05T18:34:45.274476+00:00
+50773827,Reinforcement Learning from Verifiable Rewards (eBook),https://rlvrbook.com/,52,3,2026-12-05T18:34:45.274476+00:00
+50772881,OpenEMR Electronic Health Record Platform Under Siege,https://www.vulncheck.com/blog/openemr-under-siege,87,26,2026-12-05T18:34:45.274476+00:00
+50773867,"AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",https://journals.sagepub.com/doi/10.1177/10949968261487442,43,7,2026-12-05T18:34:45.274476+00:00
+50773105,OpenAI mcpfs: MCP Filesystem Tools,https://github.com/openai/mcpfs,75,38,2026-12-05T18:34:45.274476+00:00
+50773634,Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic,https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/,43,18,2026-12-05T18:34:45.274476+00:00
+50773386,"Just know stuff. (Or, how to achieve success in a machine learning PhD)",https://kidger.site/thoughts/just-know-stuff/,30,10,2026-12-05T18:34:45.274476+00:00
+50734761,"Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",https://scene.p10node.org/en,85,7,2026-12-05T18:34:45.274476+00:00
+50772972,Show HN: Post-quantum secure boot for the ESP32 and Pico 2,https://github.com/microtun/microtun-boot,53,16,2026-12-05T18:34:45.274476+00:00
+50772169,Your Attention Costs $100k,https://tornikeo.com/your-attention-costs-100k/,849,385,2026-12-05T18:34:45.274476+00:00
+50770612,FreeHand,https://microsoft.github.io/FreeHand/,264,123,2026-12-05T18:34:45.274476+00:00
+50773964,Exercise may increase muscle size primarily by reducing protein breakdown,https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1,105,28,2026-12-05T18:34:45.274476+00:00
+50742755,Forced Colour Testing,https://www.24a11y.com/2026/forced-colour-testing/,9,0,2026-12-05T18:34:45.274476+00:00
+50770393,BetterSPICE is a free SPICE circuit simulator,https://bspicesim.com/,218,79,2026-12-05T18:34:45.274476+00:00
+50769052,Make Me a Million-Bench: a benchmark where AIs build companies in the real world,https://andonlabs.com/evals/mmm-bench,239,166,2026-12-05T18:34:45.274476+00:00
+50773480,A growing number of heists target cargoes of kit for data centres,https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme,20,2,2026-12-05T18:34:45.274476+00:00
+50771319,California to require businesses to provide customers with human support,https://calmatters.digitaldemocracy.org/bills/b-29278,506,309,2026-12-05T18:34:45.274476+00:00
+50734463,"For random numbers on the GPU, encrypt a counter",https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/,3,0,2026-12-05T18:34:45.274476+00:00
+50769342,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf],https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf,247,152,2026-12-05T18:34:45.274476+00:00
+50773516,Website where an animated cat generates your password,https://www.catpassword.com,145,49,2026-12-05T18:34:45.274476+00:00
+50775540,Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote,https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote,18,0,2026-12-05T18:34:45.274476+00:00
+50770294,What broke when I enabled PQC for Git and SSH,https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f,190,72,2026-12-05T18:34:45.274476+00:00
+50723145,Making cement in seconds just needs a big microwave,https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/,89,44,2026-12-05T18:34:45.274476+00:00
+50770896,"NSA, NIST, and post-quantum cryptography (2022)",https://blog.cr.yp.to/20220805-nsa.html,182,22,2026-12-05T18:34:45.274476+00:00
+50772813,Drop the FFN – A Column Attention Transformer for TinyStories,https://github.com/jiaminres/drop-the-ffn,24,1,2026-12-05T18:34:45.274476+00:00
+50774533,AI Cyberattack on the Government of Canada has left defence vulnerable,https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/,50,9,2026-12-05T18:34:45.274476+00:00
