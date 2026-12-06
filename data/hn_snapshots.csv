@@ -40439,3 +40439,33 @@ story_id,title,link,points,comments,scraped_at
 50773386,"Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",https://kidger.site/thoughts/just-know-stuff/,83,38,2026-12-06T00:43:34.727825+00:00
 50770970,Google Play Integrity locks out alternative operating systems,https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems,801,427,2026-12-06T00:43:34.727825+00:00
 50773105,OpenAI mcpfs: MCP Filesystem Tools,https://github.com/openai/mcpfs,111,57,2026-12-06T00:43:34.727825+00:00
+50781297,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94,88,15,2026-12-06T08:27:55.353292+00:00
+50780836,MAI Transcribe 2.5: The new frontier of speech recognition,https://microsoft.ai/news/mai-transcribe-2-5/,180,44,2026-12-06T08:27:55.353292+00:00
+50775641,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,1081,726,2026-12-06T08:27:55.353292+00:00
+50781605,Minisign 2 Is Here,https://00f.net/2026/12/04/minisign2/,26,1,2026-12-06T08:27:55.353292+00:00
+50779419,The bitter lesson for agent memory,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory,285,93,2026-12-06T08:27:55.353292+00:00
+50780204,Gaia unveils two-billion-star map of our galaxy and beyond,https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond,129,45,2026-12-06T08:27:55.353292+00:00
+50778976,I gave Claude a $100 drone and some instructions,https://oleksgorpynich.com/blog/claude-drone,171,53,2026-12-06T08:27:55.353292+00:00
+50780145,Open Music Theory,https://viva.pressbooks.pub/openmusictheory/,140,22,2026-12-06T08:27:55.353292+00:00
+50778049,"OpenBridge, a modern standard for industrial UIs",https://www.openbridge.no,287,57,2026-12-06T08:27:55.353292+00:00
+50727227,Two-Photon Mesoscope,https://github.com/benkrasnow/Two_photon_mesoscope,50,4,2026-12-06T08:27:55.353292+00:00
+50717499,Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything,https://github.com/baidu/Unlimited-SVG/,66,1,2026-12-06T08:27:55.353292+00:00
+50776982,The need for at least a third mobile OS option,https://blog.ovalerio.net/archives/3359,241,167,2026-12-06T08:27:55.353292+00:00
+50722008,"Snakes can cartwheel, hilarious new slow-motion footage shows",https://www.sciencefocus.com/news/snakes-cartwheel-footage,53,6,2026-12-06T08:27:55.353292+00:00
+50779630,Linux 7.3 on a stock 4 MB Macintosh Plus,https://github.com/ActionRetro/nugget-linux,115,33,2026-12-06T08:27:55.353292+00:00
+50780294,Plato's Key-a rotation and a global scale let an LLM use other's representations,https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key,59,6,2026-12-06T08:27:55.353292+00:00
+50774578,Mistral Vibe: The coding agent for chonky codebases,https://mistral.ai/products/vibe/,393,137,2026-12-06T08:27:55.353292+00:00
+50780803,Time to Replace the Managers with AI?,https://openexecutive.ai,27,31,2026-12-06T08:27:55.353292+00:00
+50776787,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",https://dreamstation.systems/personal/dkimdebian.html,206,35,2026-12-06T08:27:55.353292+00:00
+50780464,Practical Quantum Safe Bitcoin,https://github.com/EspressoSystems/PQSB,36,28,2026-12-06T08:27:55.353292+00:00
+50775795,"Yes, P-256 is probably cooked",https://www.int08h.com/post/how-cooked-are-your-keys/,310,161,2026-12-06T08:27:55.353292+00:00
+50761662,Owls in Towels,https://owlsintowels.org/,438,44,2026-12-06T08:27:55.353292+00:00
+50716402,Investigating Phantom Memory in Kubernetes,https://hatchet.run/blog/kubernetes-phantom-memory,12,1,2026-12-06T08:27:55.353292+00:00
+50762542,They should be dead: how snow insects survive freezing temps,https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/,11,1,2026-12-06T08:27:55.353292+00:00
+50781172,Pioneer Head Unit Animations,https://github.com/youxufkhan/carozerra,19,4,2026-12-06T08:27:55.353292+00:00
+50781274,"A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",https://polyproto.org/blog/2026/12/04/pqc-situation/,10,3,2026-12-06T08:27:55.353292+00:00
+50777765,Cryptography rumors are getting more specific,https://www.johndcook.com/blog/2026/12/05/dlp-attack/,189,127,2026-12-06T08:27:55.353292+00:00
+50779417,Claude Coke: Would Al agents buy cocaine from the dark web?,https://ghollbeck.github.io/claude-coke-blog/,64,35,2026-12-06T08:27:55.353292+00:00
+50744404,Does a worm have thoughts? A conversation with biologist Michael Levin,https://new.life.com/stories-details/michael-levin-consciousness,22,4,2026-12-06T08:27:55.353292+00:00
+50777858,Science fiction for people who hate science fiction,https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/,112,175,2026-12-06T08:27:55.353292+00:00
+50781441,"WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812,4,0,2026-12-06T08:27:55.353292+00:00
