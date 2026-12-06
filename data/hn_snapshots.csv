@@ -40409,3 +40409,33 @@ story_id,title,link,points,comments,scraped_at
 50770896,"NSA, NIST, and post-quantum cryptography (2022)",https://blog.cr.yp.to/20220805-nsa.html,182,22,2026-12-05T18:34:45.274476+00:00
 50772813,Drop the FFN – A Column Attention Transformer for TinyStories,https://github.com/jiaminres/drop-the-ffn,24,1,2026-12-05T18:34:45.274476+00:00
 50774533,AI Cyberattack on the Government of Canada has left defence vulnerable,https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/,50,9,2026-12-05T18:34:45.274476+00:00
+50775641,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,853,627,2026-12-06T00:43:34.727825+00:00
+50778049,"OpenBridge, a modern standard for industrial UIs",https://www.openbridge.no,149,27,2026-12-06T00:43:34.727825+00:00
+50779419,The bitter lesson for agent memory,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory,23,3,2026-12-06T00:43:34.727825+00:00
+50776787,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",https://dreamstation.systems/personal/dkimdebian.html,158,26,2026-12-06T00:43:34.727825+00:00
+50772169,Your Attention Costs $100k,https://tornikeo.com/your-attention-costs-100k/,989,431,2026-12-06T00:43:34.727825+00:00
+50777765,Cryptography rumors are getting more specific,https://www.johndcook.com/blog/2026/12/05/dlp-attack/,99,55,2026-12-06T00:43:34.727825+00:00
+50772977,"OpenSSH: ""switch default key type generated to ECDSA NISTP384""",https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8,529,270,2026-12-06T00:43:34.727825+00:00
+50774578,Mistral Vibe: The coding agent for chonky codebases,https://mistral.ai/products/vibe/,311,115,2026-12-06T00:43:34.727825+00:00
+50777899,I'm Archiving the GTK Bindings,https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601,56,32,2026-12-06T00:43:34.727825+00:00
+50778105,RSS Still Works,https://toolbox.rss.here.now/,209,83,2026-12-06T00:43:34.727825+00:00
+50778103,Royal Society Publishing Photography Competition Finalists 2026,https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/,38,3,2026-12-06T00:43:34.727825+00:00
+50775795,"Yes, P-256 is probably cooked",https://www.int08h.com/post/how-cooked-are-your-keys/,199,103,2026-12-06T00:43:34.727825+00:00
+50776982,The need for at least a third mobile OS option,https://blog.ovalerio.net/archives/3359,91,66,2026-12-06T00:43:34.727825+00:00
+50777858,Science Fiction for People Who Hate Science Fiction,https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/,53,78,2026-12-06T00:43:34.727825+00:00
+50743213,Proof-oriented programming in Verus vs. Lean,https://willcrichton.net/notes/verus-lean-bitset/,33,8,2026-12-06T00:43:34.727825+00:00
+50778581,"""I Know Better Than You"": Evaluating Silent Instruction Overrides – 15 Models",https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612,14,8,2026-12-06T00:43:34.727825+00:00
+50735473,Implementing 128-bit atomics in Cranelift,https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/,5,0,2026-12-06T00:43:34.727825+00:00
+50777949,Brazil Sends Google the Bill for YouTube's Fake AI Doctors,https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/,137,42,2026-12-06T00:43:34.727825+00:00
+50777628,Anthropic is not living up to its ideals,https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals,245,159,2026-12-06T00:43:34.727825+00:00
+50722754,Celestial Navigation,https://calebkruse.com/10-projects/sextant/,19,2,2026-12-06T00:43:34.727825+00:00
+50773224,Why not rewrite ESLint in Rust?,https://github.com/eslint/eslint/discussions/21626,224,205,2026-12-06T00:43:34.727825+00:00
+50777717,All-Attention Transformer,https://arxiv.org/abs/1907.01470,26,8,2026-12-06T00:43:34.727825+00:00
+50779126,Secret Elliptic Curveballs,https://www.netmeister.org/blog/curveballs.html,9,0,2026-12-06T00:43:34.727825+00:00
+50778122,Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters,https://d20bench.com,14,1,2026-12-06T00:43:34.727825+00:00
+50773867,"AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",https://journals.sagepub.com/doi/10.1177/10949968261487442,105,43,2026-12-06T00:43:34.727825+00:00
+50772881,OpenEMR Electronic Health Record Platform Under Siege,https://www.vulncheck.com/blog/openemr-under-siege,124,50,2026-12-06T00:43:34.727825+00:00
+50773827,Reinforcement Learning from Verifiable Rewards (eBook),https://rlvrbook.com/,101,13,2026-12-06T00:43:34.727825+00:00
+50773386,"Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",https://kidger.site/thoughts/just-know-stuff/,83,38,2026-12-06T00:43:34.727825+00:00
+50770970,Google Play Integrity locks out alternative operating systems,https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems,801,427,2026-12-06T00:43:34.727825+00:00
+50773105,OpenAI mcpfs: MCP Filesystem Tools,https://github.com/openai/mcpfs,111,57,2026-12-06T00:43:34.727825+00:00
