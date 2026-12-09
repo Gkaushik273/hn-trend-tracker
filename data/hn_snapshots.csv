@@ -40679,3 +40679,33 @@ story_id,title,link,points,comments,scraped_at
 50808399,Every infra tool eventually hosts a Minecraft server,https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/,68,11,2026-12-09T03:58:52.244813+00:00
 50807506,Show HN: Gaussian Splat of a Blue Morpho Didius,https://superspl.at/scene/5a0f9818,166,29,2026-12-09T03:58:52.244813+00:00
 50777569,Show HN: FiiO Snowsky Disc player custom firmware,https://github.com/olegantonyan/discfw,45,20,2026-12-09T03:58:52.244813+00:00
+50823377,Theta. The first foundation model of neural networks,https://weightspacelabs.ai/theta/,237,101,2026-12-09T17:43:21.867630+00:00
+50822944,Why are we taking AI executives seriously?,item?id=50822944,547,436,2026-12-09T17:43:21.867630+00:00
+50818064,Anneal – Formal verification for Rust programs in Lean 4,https://github.com/google/anneal,649,191,2026-12-09T17:43:21.867630+00:00
+50818663,Kodak Revives Microfilm for Long-Term Records Preservation,https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/,392,177,2026-12-09T17:43:21.867630+00:00
+50774622,Understanding the VP ≠ VNP Proof,https://www.daniellowengrub.com/blog/2026/11/29/vnp,42,14,2026-12-09T17:43:21.867630+00:00
+50822639,SwiftCrossUI,https://swiftcrossui.dev,36,4,2026-12-09T17:43:21.867630+00:00
+50810966,Nano Banana 3,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/,1243,568,2026-12-09T17:43:21.867630+00:00
+50825328,Anthropic tries to block Claude from being used to crack security systems,https://www.bbc.com/news/articles/cmg46px4gee7o,27,11,2026-12-09T17:43:21.867630+00:00
+50780575,The 10 Levels of Shader Math,https://fragcoord.xyz/t/tf1bv2g5,273,61,2026-12-09T17:43:21.867630+00:00
+50809071,On Donald Knuth’s lecture “Claude and The Art of Computer Programming”,https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end,1023,656,2026-12-09T17:43:21.867630+00:00
+50783705,Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf],https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf,63,23,2026-12-09T17:43:21.867630+00:00
+50813672,Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad,https://web.eecs.umich.edu/~paulgrub/essay.html,454,184,2026-12-09T17:43:21.867630+00:00
+50823972,Hetzner threatened to lock out BetterStack,https://betterstack.com/blog/hetzner-locks-our-servers/,146,103,2026-12-09T17:43:21.867630+00:00
+50771154,Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256,https://twitter.com/paulmillr/status/2129049156719427881,221,65,2026-12-09T17:43:21.867630+00:00
+50810026,Solving the K8s-1M Problem,https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/,27,4,2026-12-09T17:43:21.867630+00:00
+50819142,The Intel 8087 chip: logarithm algorithms,http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html,144,29,2026-12-09T17:43:21.867630+00:00
+50812260,I am curious about the anti-AI motivations,https://twitter.com/ID_AA_Carmack/status/2130364067005251907,399,994,2026-12-09T17:43:21.867630+00:00
+50810899,"State of AI, 2026",https://openrouter.ai/state-of-ai/2026,576,192,2026-12-09T17:43:21.867630+00:00
+50818230,Building a networking switch ASIC chip,https://essenceia.github.io/projects/expresso/,180,22,2026-12-09T17:43:21.867630+00:00
+50814216,"The Unruh effect, without the acceleration",https://physics.aps.org/articles/pdf/10.1103/Physics.19.160,33,8,2026-12-09T17:43:21.867630+00:00
+50813095,Vega,https://www.nianticspatial.com/blog/vega,477,123,2026-12-09T17:43:21.867630+00:00
+50825485,"Fourteen US sailors took their lives during Iran war, Navy confirms",https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides,9,0,2026-12-09T17:43:21.867630+00:00
+50806994,Local LLM development is here?,https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/,461,402,2026-12-09T17:43:21.867630+00:00
+50773150,Why did big pharmaceutical companies abandon antibiotics?,https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies,225,235,2026-12-09T17:43:21.867630+00:00
+50808749,Ask HN: I'm burned out,item?id=50808749,1063,571,2026-12-09T17:43:21.867630+00:00
+50818260,Daemonless.io: Over 160 native FreeBSD OCI containers,https://daemonless.io/,105,11,2026-12-09T17:43:21.867630+00:00
+50788503,Ed448 – Goldilocks and Elliptic Curve Cryptography,https://www.johndcook.com/blog/2026/12/06/ed448/,121,49,2026-12-09T17:43:21.867630+00:00
+50813949,On Czech Cubist architecture,https://newcriterion.com/article/czech-please/,49,10,2026-12-09T17:43:21.867630+00:00
+50814250,Cloudflare CLI (cf) 1.0 is now generally available,https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/,250,78,2026-12-09T17:43:21.867630+00:00
+50804628,The New Autodidacts,https://yalereview.org/article/charlie-tyson-new-autodidacts,221,91,2026-12-09T17:43:21.867630+00:00
