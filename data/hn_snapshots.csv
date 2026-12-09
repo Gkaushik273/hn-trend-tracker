@@ -40649,3 +40649,33 @@ story_id,title,link,points,comments,scraped_at
 50800677,Unprivileged users can hijack TCP ports on Linux kernels since 4.11,https://www.openwall.com/lists/oss-security/2026/12/07/3,742,167,2026-12-08T18:54:26.310805+00:00
 50802204,"Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",https://twitter.com/__alpoge__/status/2130080183470411888,642,620,2026-12-08T18:54:26.310805+00:00
 50809692,Anthropic makes first payment in record £1.1B settlement,https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html,113,77,2026-12-08T18:54:26.310805+00:00
+50818064,Anneal – Formal verification for Rust programs in Lean 4,https://github.com/google/anneal,26,5,2026-12-09T03:58:52.244813+00:00
+50810966,Nano Banana 3,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/,904,456,2026-12-09T03:58:52.244813+00:00
+50813672,Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad,https://web.eecs.umich.edu/~paulgrub/essay.html,252,90,2026-12-09T03:58:52.244813+00:00
+50809071,On Donald Knuth’s lecture “Claude and The Art of Computer Programming”,https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end,726,505,2026-12-09T03:58:52.244813+00:00
+50813095,Vega,https://www.nianticspatial.com/blog/vega,324,82,2026-12-09T03:58:52.244813+00:00
+50771154,Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256,https://twitter.com/paulmillr/status/2129049156719427881,15,0,2026-12-09T03:58:52.244813+00:00
+50810899,"State of AI, 2026",https://openrouter.ai/state-of-ai/2026,352,124,2026-12-09T03:58:52.244813+00:00
+50773150,Why did big pharmaceutical companies abandon antibiotics?,https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies,112,87,2026-12-09T03:58:52.244813+00:00
+50816784,GameStop exits its entire Bitcoin position at below purchase price,https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price,169,87,2026-12-09T03:58:52.244813+00:00
+50804628,The New Autodidacts,https://yalereview.org/article/charlie-tyson-new-autodidacts,132,60,2026-12-09T03:58:52.244813+00:00
+50806994,Local LLM development is here?,https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/,277,293,2026-12-09T03:58:52.244813+00:00
+50780499,The Impossible Dance: Proving Saari's four-body conjecture after 56 years,https://saariproject.web.illinois.edu/,19,1,2026-12-09T03:58:52.244813+00:00
+50808749,Ask HN: I'm burned out,item?id=50808749,710,391,2026-12-09T03:58:52.244813+00:00
+50814491,After the Lead Detonation in Iowa,https://www.science.org/content/blog-post/after-lead-detonation-iowa,307,203,2026-12-09T03:58:52.244813+00:00
+50810573,Life has seven secrets but I can only remember one at a time,https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can,221,83,2026-12-09T03:58:52.244813+00:00
+50814250,Cloudflare CLI (cf) 1.0 is now generally available,https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/,103,32,2026-12-09T03:58:52.244813+00:00
+50800730,The War Thunder Forum Closure,https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315,141,240,2026-12-09T03:58:52.244813+00:00
+50811208,Updates to our Usage Policy and cyber safeguards for cryptanalysis,https://claude.com/changelog/cyber-safeguards-cryptanalysis,131,81,2026-12-09T03:58:52.244813+00:00
+50765947,"The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",https://melmagazine.com/en-us/story/mudflap-girl,39,9,2026-12-09T03:58:52.244813+00:00
+50807594,Security Update Regarding HashiCorp CI Systems,https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844,764,330,2026-12-09T03:58:52.244813+00:00
+50810882,The EU is sneaking Chat Control through the backdoor,https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance,702,286,2026-12-09T03:58:52.244813+00:00
+50745221,Solving the 1B Concurrent Connections (C1B) Problem on My Laptop,https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/,119,20,2026-12-09T03:58:52.244813+00:00
+50811663,Copilot Fusion,https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/,170,105,2026-12-09T03:58:52.244813+00:00
+50811152,Frank Miller has died,https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/,272,121,2026-12-09T03:58:52.244813+00:00
+50810109,Plasma physics progress towards fusion energy,https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria,132,108,2026-12-09T03:58:52.244813+00:00
+50779353,Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025),https://www.nature.com/articles/s43247-025-02904-y,91,16,2026-12-09T03:58:52.244813+00:00
+50779728,Show HN: Agora – The Project Explorer (2.5D/3D Civ style),item?id=50779728,20,4,2026-12-09T03:58:52.244813+00:00
+50808399,Every infra tool eventually hosts a Minecraft server,https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/,68,11,2026-12-09T03:58:52.244813+00:00
+50807506,Show HN: Gaussian Splat of a Blue Morpho Didius,https://superspl.at/scene/5a0f9818,166,29,2026-12-09T03:58:52.244813+00:00
+50777569,Show HN: FiiO Snowsky Disc player custom firmware,https://github.com/olegantonyan/discfw,45,20,2026-12-09T03:58:52.244813+00:00
