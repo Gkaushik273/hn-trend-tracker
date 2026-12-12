@@ -40829,3 +40829,33 @@ story_id,title,link,points,comments,scraped_at
 50860362,PostHog got attacked and what we're doing about it,https://posthog.com/blog/posthog-attack-dec-2026,149,90,2026-12-12T07:58:34.071388+00:00
 50852005,Dario Amodei wants to destroy open LLMs through the TRACE Act?,https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants,1956,945,2026-12-12T07:58:34.071388+00:00
 50854365,Drones that land on live power lines and recharge from the magnetic field,https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/,150,77,2026-12-12T07:58:34.071388+00:00
+50870018,I found re-used images in Alzheimer's papers,https://science.caseyhandmer.com/alzheimers/,181,81,2026-12-12T23:47:22.877854+00:00
+50867875,The abc conjecture [pdf],https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf,445,435,2026-12-12T23:47:22.877854+00:00
+50869674,Zinc: An OCaml Bytecode CPU on FPGA,https://www.tunbury.org/2026/12/02/zinc-fpga/,57,0,2026-12-12T23:47:22.877854+00:00
+50870672,OpenAI's proof of the Extended Riemann Hypothesis passes lean checks,https://math.mit.edu/~drew/erh/,19,1,2026-12-12T23:47:22.877854+00:00
+50867196,TableTop-Beamer: Atmospheric projection mapping for tabletop board games,https://github.com/McFredward/TableTop-Beamer,245,52,2026-12-12T23:47:22.877854+00:00
+50867581,"MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",https://www.openwall.com/lists/oss-security/2026/12/12/5,251,64,2026-12-12T23:47:22.877854+00:00
+50870982,Why JRR Tolkien never goes out of date,https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date,7,0,2026-12-12T23:47:22.877854+00:00
+50861722,Acorn Computers co-founder Chris Curry dies aged 80,https://www.bbc.co.uk/news/articles/cw62p1pevy79o,123,31,2026-12-12T23:47:22.877854+00:00
+50842627,A Brain Tumor Patient's Journey,https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/,54,6,2026-12-12T23:47:22.877854+00:00
+50867211,Critical security update in Home Assistant 2026.12.2,https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/,130,117,2026-12-12T23:47:22.877854+00:00
+50870425,Algebraic Independence of Odd Zeta Values [pdf],https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf,9,1,2026-12-12T23:47:22.877854+00:00
+50865757,Ask HN: What are your favorite niche books?,item?id=50865757,195,248,2026-12-12T23:47:22.877854+00:00
+50870327,BMDS – Bare Metal Do Stuff,https://github.com/jthwho/bmds,10,2,2026-12-12T23:47:22.877854+00:00
+50869171,Cat Petting Simulator,https://pet-the-cat.pages.dev/,55,32,2026-12-12T23:47:22.877854+00:00
+50796581,Building a 3″ 1S Toothpick FPV Drone,https://www.jakobmaier.at/posts/3-inch-toothpick-drone/,6,0,2026-12-12T23:47:22.877854+00:00
+50855927,Sony's Camera BootROM Backdoor,https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html,47,39,2026-12-12T23:47:22.877854+00:00
+50868134,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus,https://github.com/tuct/alpstuga-esphome,47,16,2026-12-12T23:47:22.877854+00:00
+50869932,Ask HN: How unsafe are old devices?,item?id=50869932,29,18,2026-12-12T23:47:22.877854+00:00
+50861500,How Diplomats See the World,https://asteriskmag.com/issues/15/how-diplomats-see-the-world,621,160,2026-12-12T23:47:22.877854+00:00
+50869544,OpenAI reportedly sees major revenue slowdown,https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98,70,34,2026-12-12T23:47:22.877854+00:00
+50869526,The Making of a Market Maker (2025),https://colossus.com/article/thomas-peterffy-market-maker/,11,1,2026-12-12T23:47:22.877854+00:00
+50854703,Stop the STOP CSAM Act,https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/,869,271,2026-12-12T23:47:22.877854+00:00
+50864434,"Show HN: Building a peer to peer ""internet""",https://github.com/plainprince/pwb,203,120,2026-12-12T23:47:22.877854+00:00
+50865101,Show HN: No Slop UI,https://no-slop-ui.dev/,81,60,2026-12-12T23:47:22.877854+00:00
+50866006,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon,https://github.com/dadanobel/ptolemy,92,27,2026-12-12T23:47:22.877854+00:00
+50863119,Show HN: Turning an old iPad into an always-on wall dashboard,https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html,62,34,2026-12-12T23:47:22.877854+00:00
+50866224,"Where we live, and where we don't",https://wherewelive.bogachev.fr/,146,57,2026-12-12T23:47:22.877854+00:00
+50867684,QEMU is wasting your time,https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time,124,55,2026-12-12T23:47:22.877854+00:00
+50838492,The First Tandy Business Computer,https://tandy10.com/,53,13,2026-12-12T23:47:22.877854+00:00
+50869295,Debian Linux on 2020 iPad Pro with A12Z SoC,https://github.com/Pauli1Go/a12z-linux,11,0,2026-12-12T23:47:22.877854+00:00
