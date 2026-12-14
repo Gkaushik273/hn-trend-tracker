@@ -40919,3 +40919,33 @@ story_id,title,link,points,comments,scraped_at
 50872677,Opus and Sonnet keep breaking written rules in skills,https://ajaychavda.com/blog/turn-off-superpowers-frontier-models,106,80,2026-12-14T02:34:45.285255+00:00
 50875205,Engineered fabric cools skin by up to 12°C in extreme heat,https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat,260,116,2026-12-14T02:34:45.285255+00:00
 50850086,Reprogramming Kernels for Rubin,https://modal.com/blog/reprogramming-rubin,7,0,2026-12-14T02:34:45.285255+00:00
+50889013,DeepSeek-v4.1-Flash-1214,https://api-docs.deepseek.com/zh-cn/updates/,1331,604,2026-12-14T18:19:45.291216+00:00
+50893491,US cybersecurity firm Kryptos Logic provided code which powered Predator spyware,https://www.lighthousereports.com/investigation/hidden-exploits/,42,2,2026-12-14T18:19:45.291216+00:00
+50891222,Service Degradation on Microsoft 365,https://status.cloud.microsoft/#2026-12-14,166,63,2026-12-14T18:19:45.291216+00:00
+50889233,HashiCorp HCP Terraform is still down after the weekend,https://status.hashicorp.com,337,197,2026-12-14T18:19:45.291216+00:00
+50892628,Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets,https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/,39,14,2026-12-14T18:19:45.291216+00:00
+50893169,Gemini Agent,https://gemini.google/overview/agent/,24,10,2026-12-14T18:19:45.291216+00:00
+50893978,"New version of Monica, the personal CRM",https://www.monicahq.com/en/blog/open-to-everyone/,13,6,2026-12-14T18:19:45.291216+00:00
+50888073,Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log,https://github.com/google-antigravity/antigravity-cli/issues/1641,374,162,2026-12-14T18:19:45.291216+00:00
+50893397,Show HN: Grad – open-source post-training stack for developers,https://github.com/gradiated/grad,26,3,2026-12-14T18:19:45.291216+00:00
+50890140,GPUI Kit 1.0,https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0,103,25,2026-12-14T18:19:45.291216+00:00
+50891739,Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web,https://agentjam.com,30,13,2026-12-14T18:19:45.291216+00:00
+50890747,Ask HN: How do you deal with AI anxiety?,item?id=50890747,332,383,2026-12-14T18:19:45.291216+00:00
+50891531,Recalculating How We Use WebAssembly,https://sarah.dev/blog/recalculating-how-we-use-webassembly/,47,16,2026-12-14T18:19:45.291216+00:00
+50890044,DeepSeek v4.1 Flash 1214 after an hour of use,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214,82,21,2026-12-14T18:19:45.291216+00:00
+50888574,GitHub Sponsors is still not paying thousands of dollars to open source devs,https://tadhglewis.dev/github-sponsors-not-paid/,1404,218,2026-12-14T18:19:45.291216+00:00
+50891230,Algorithmic Wage Experiments Destabilize Nursing,https://ainowinstitute.org/publications/research/same-gig-different-pay,139,114,2026-12-14T18:19:45.291216+00:00
+50890715,An O(N) implicit representation for the Koch Snowflake,https://www.mattkeeter.com/blog/2026-11-23-snowflake/,44,0,2026-12-14T18:19:45.291216+00:00
+50891170,"Show HN: Pomar – Small, fast compiling, system programming language",https://bbodi.github.io/pomarlang/,19,40,2026-12-14T18:19:45.291216+00:00
+50892409,Tell Congress: No ID Checks for Open Models – OSAI Defense,https://osaidefense.org/campaigns/stop-the-trace-act/,82,3,2026-12-14T18:19:45.291216+00:00
+50890881,Force People to Form Models,https://bugsingrass.substack.com/p/some-things-i-noticed-taing,40,19,2026-12-14T18:19:45.291216+00:00
+50891104,If Lisp and C made a super-baby,https://x2c-lang.dev/,58,61,2026-12-14T18:19:45.291216+00:00
+50893962,I cut GTA Online loading times by 70% (2021),https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/,5,1,2026-12-14T18:19:45.291216+00:00
+50890071,Rails-formal: TLA+ models of concurrent designs in Ruby on Rails,https://github.com/rafaelfranca/rails-formal,33,15,2026-12-14T18:19:45.291216+00:00
+50853966,Anteater Lab – a variation on Langton's Ant that gobbles up the whole board,https://sites.google.com/view/anteater-lab/,8,3,2026-12-14T18:19:45.291216+00:00
+50892557,"NIH director says ""Havana syndrome"" research was manipulated, unethical",https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/,43,26,2026-12-14T18:19:45.291216+00:00
+50845839,How do cryptographic algorithms get broken? – Lessons from MD4 and MD5,https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html,40,25,2026-12-14T18:19:45.291216+00:00
+50806872,Strudel Flow: a flow-based musical sequencer,https://xyflow.com/strudel-flow,87,18,2026-12-14T18:19:45.291216+00:00
+50854813,Off-CPU latency profiling on Linux is an unsolved problem (by choice),https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/,42,7,2026-12-14T18:19:45.291216+00:00
+50888384,Advent of NT4,https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html,95,27,2026-12-14T18:19:45.291216+00:00
+50890206,Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg,https://github.com/gnawbit/tabretake,26,1,2026-12-14T18:19:45.291216+00:00
