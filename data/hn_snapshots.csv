@@ -40949,3 +40949,33 @@ story_id,title,link,points,comments,scraped_at
 50854813,Off-CPU latency profiling on Linux is an unsolved problem (by choice),https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/,42,7,2026-12-14T18:19:45.291216+00:00
 50888384,Advent of NT4,https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html,95,27,2026-12-14T18:19:45.291216+00:00
 50890206,Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg,https://github.com/gnawbit/tabretake,26,1,2026-12-14T18:19:45.291216+00:00
+50903585,Principles of Loop Engineering,https://jonathannen.com/principles-of-loop-engineering/,164,91,2026-12-15T14:15:53.632909+00:00
+50899404,GPT-6.3 Astra is a beast at video creation and 3D modeling,https://simonwillison.net/2026/Dec/13/astra-is-a-beast/,737,337,2026-12-15T14:15:53.632909+00:00
+50870037,"Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4,46,12,2026-12-15T14:15:53.632909+00:00
+50895017,Skydive,https://openai.com/index/meet-skydive/,1534,1302,2026-12-15T14:15:53.632909+00:00
+50889013,DeepSeek-v4.1-Flash-1214,https://api-docs.deepseek.com/zh-cn/updates/,2256,951,2026-12-15T14:15:53.632909+00:00
+50903429,The Xserve Raid Battery Module Has an iBook G3 Battery Inside,https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/,33,2,2026-12-15T14:15:53.632909+00:00
+50887502,Polish Diacritics: How To?,https://www.twardoch.com/download/polishhowto/index.html,10,5,2026-12-15T14:15:53.632909+00:00
+50854178,How to get P-384 certificates from Let's Encrypt,https://sslboard.com/blog/p384-certificates-lets-encrypt.md/,202,77,2026-12-15T14:15:53.632909+00:00
+50895419,Technical Review at Oxide,https://rfd.shared.oxide.computer/rfd/0801,442,139,2026-12-15T14:15:53.632909+00:00
+50865952,Mecari – Japanese pronunciation and pitch accent predictor,https://google.github.io/mecari/,87,25,2026-12-15T14:15:53.632909+00:00
+50896804,MacBooks can feel what you type: read keystrokes from the built-in motion sensor,https://github.com/ds-kimi/keytremor,388,129,2026-12-15T14:15:53.632909+00:00
+50899866,Kill Your Darlings: Your Network Edge Needs to Go,https://taggart-tech.com/edge/,163,71,2026-12-15T14:15:53.632909+00:00
+50893169,Gemini Agent,https://gemini.google/overview/agent/,581,284,2026-12-15T14:15:53.632909+00:00
+50889233,HashiCorp HCP Terraform is still down after the weekend,https://status.hashicorp.com,671,416,2026-12-15T14:15:53.632909+00:00
+50894248,No home,https://ethanmarcotte.com/wrote/no-home/,487,189,2026-12-15T14:15:53.632909+00:00
+50897197,Unauthorized access to the information system of France's Ministry of Finance,https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/,272,63,2026-12-15T14:15:53.632909+00:00
+50895210,I got hacked and now treat local security with more care,https://mrlokans.work/posts/towards-a-more-secure-local-environment/,360,148,2026-12-15T14:15:53.632909+00:00
+50888309,"Show HN: Polyhedron nets, rearrange and fold in SVG+JS",https://erdos.dev/polyhedra/#cuboctahedron,34,6,2026-12-15T14:15:53.632909+00:00
+50894420,Wait till AI turns its attention to papers in the humanities and social sciences,https://twitter.com/paulg/status/2132515722815316160,244,358,2026-12-15T14:15:53.632909+00:00
+50893962,I cut GTA Online loading times by 70% (2021),https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/,376,162,2026-12-15T14:15:53.632909+00:00
+50894458,Permission received from Arm to keep running this site,https://arm.jonpalmisc.com/?date=20261214,879,97,2026-12-15T14:15:53.632909+00:00
+50902382,Beal's Conjecture Solved [pdf],https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf,98,74,2026-12-15T14:15:53.632909+00:00
+50893491,US cybersecurity firm Kryptos Logic provided code which powered Predator spyware,https://www.lighthousereports.com/investigation/hidden-exploits/,278,29,2026-12-15T14:15:53.632909+00:00
+50867084,Relativistic Ringworlds (2019),https://oikofuge.com/relativistic-ringworlds/,33,9,2026-12-15T14:15:53.632909+00:00
+50891222,Service Degradation on Microsoft 365,https://status.cloud.microsoft/#2026-12-14,310,124,2026-12-15T14:15:53.632909+00:00
+50899093,Verification of the Alpöge–Anonymous–Claude Lean Proofs,https://math.mit.edu/~drew/alpoge-anon-claude/index.html,127,111,2026-12-15T14:15:53.632909+00:00
+50872804,Qualcomm builds its next flagship phone chip like a laptop processor,https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html,86,70,2026-12-15T14:15:53.632909+00:00
+50892557,"NIH director says ""Havana syndrome"" research was manipulated, unethical",https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/,219,173,2026-12-15T14:15:53.632909+00:00
+50899849,"Haiku Activity and Contract Report, November 2026",https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026,94,45,2026-12-15T14:15:53.632909+00:00
+50891904,LLM Memory Calculator,https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/,135,24,2026-12-15T14:15:53.632909+00:00
