@@ -41069,3 +41069,33 @@ story_id,title,link,points,comments,scraped_at
 50919789,Decoupling the Unix Dynamic Linker from the C Library,https://arxiv.org/abs/2612.23815,211,79,2026-12-17T00:27:18.095489+00:00
 50872453,"PGPony: Real PGP encryption, in your pocket",https://pgpony.app/,30,7,2026-12-17T00:27:18.095489+00:00
 50917360,"Volumetric clouds in WebGL 2, rendered in real time in the browser",https://cloud-lab-lovis.vercel.app,437,86,2026-12-17T00:27:18.095489+00:00
+50927980,"Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",item?id=50927980,1041,419,2026-12-17T06:22:03.021428+00:00
+50924202,The end of Anna's Archive,https://annas-archive.gl/,2781,682,2026-12-17T06:22:03.021428+00:00
+50930674,Condemn Alpöge and Anthropic's anti-scientific behavior,https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/,125,78,2026-12-17T06:22:03.021428+00:00
+50925154,Own Your Phone,https://www.ownyourphone.org/,947,268,2026-12-17T06:22:03.021428+00:00
+50928210,Linux privilege escalation on every kernel from v4.20,https://seclists.org/oss-sec/2026/q4/1214,282,100,2026-12-17T06:22:03.021428+00:00
+50926931,Windscribe Is Leaving Canada,https://windscribe.com/blog/windscribe-is-leaving-canada/,276,37,2026-12-17T06:22:03.021428+00:00
+50900902,FreeBSD 15.2 Release,https://www.freebsd.org/releases/15.2R/relnotes/,22,1,2026-12-17T06:22:03.021428+00:00
+50928992,"PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",https://www.pgbouncer.org/changelog.html#pgbouncer-126x,119,17,2026-12-17T06:22:03.021428+00:00
+50924548,Tapping Don't Allow did not stop an app from accessing camera in iOS,https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/,403,116,2026-12-17T06:22:03.021428+00:00
+50927560,Show HN: I'm 80 and built a wisdom playground with AI,https://wisdomtable.ai/,228,48,2026-12-17T06:22:03.021428+00:00
+50925298,Gemini Live 1 and Gemini Live Duplex 1,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/,281,110,2026-12-17T06:22:03.021428+00:00
+50923985,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,https://redis.io/blog/security-incident-redis-development-systems-122026/,322,85,2026-12-17T06:22:03.021428+00:00
+50890124,Pixel Art for an Incompetent Artist,https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/,70,29,2026-12-17T06:22:03.021428+00:00
+50925121,Upcoming Critical PHP Security Release,https://www.php.net/archive/2026.php,199,121,2026-12-17T06:22:03.021428+00:00
+50921804,AI undermines decades of research on effective problem solving,https://www.fast.ai/posts/2026-12-09-problem-finding/,444,193,2026-12-17T06:22:03.021428+00:00
+50920167,Micron and Apple expand partnership with American-made memory,https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/,461,213,2026-12-17T06:22:03.021428+00:00
+50920909,Opensky – Open-source alternative to OpenAI Skydive,https://github.com/saadkamal/opensky,481,121,2026-12-17T06:22:03.021428+00:00
+50929378,A woman buried in France 23k years ago carried Siberian DNA,https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635,51,8,2026-12-17T06:22:03.021428+00:00
+50925648,Muse Ember 1.1,https://dev.meta.ai/models/muse-ember,167,73,2026-12-17T06:22:03.021428+00:00
+50921788,Allstate has been attacked almost continuously by AI tools,https://www.allstate.com/serviceupdate,474,354,2026-12-17T06:22:03.021428+00:00
+50867238,One of the Largest Crab Aggregations Ever Recorded [video],https://www.youtube.com/watch?v=LrsSWNXLFyc,63,13,2026-12-17T06:22:03.021428+00:00
+50925118,Xorg-Server 26.1.0,https://lists.x.org/archives/xorg-announce/2026-December/003775.html,159,78,2026-12-17T06:22:03.021428+00:00
+50921498,What's using all my System Data on iOS?,https://sebastian.io/blog/tracking-ios-storage-system-data,167,58,2026-12-17T06:22:03.021428+00:00
+50927987,CU scientists discover first new land mammal from the US in 8 decades,https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades,66,6,2026-12-17T06:22:03.021428+00:00
+50885457,Rilke in Spain and the Spirit World,https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/,25,1,2026-12-17T06:22:03.021428+00:00
+50924467,Further theorems beyond the 41 dropped by Alpöge–Anon–Claude,https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html,147,103,2026-12-17T06:22:03.021428+00:00
+50921547,Gemini Titanium,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/,673,311,2026-12-17T06:22:03.021428+00:00
+50923155,SDR32 – A Modern RTL-SDR Alternative,https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative,156,42,2026-12-17T06:22:03.021428+00:00
+50873899,What Is Entropy? A Measure of Just How Little We Know,https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/,79,16,2026-12-17T06:22:03.021428+00:00
+50927814,I don't want your goddamn Claude output,item?id=50927814,1360,614,2026-12-17T06:22:03.021428+00:00
