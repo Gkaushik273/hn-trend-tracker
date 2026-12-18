@@ -41219,3 +41219,33 @@ story_id,title,link,points,comments,scraped_at
 50925154,Own Your Phone,https://www.ownyourphone.org/,1748,506,2026-12-18T01:53:56.690778+00:00
 50942882,Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration,https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050,29,8,2026-12-18T01:53:56.690778+00:00
 50890124,Pixel art for an incompetent artist,https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/,222,121,2026-12-18T01:53:56.690778+00:00
+50947153,The Hacker News community in your city,https://meet.hn,196,51,2026-12-18T07:38:28.470308+00:00
+50940325,Mistral 5 Nano and Flash,https://mistral.ai/news/mistral-5/,1244,330,2026-12-18T07:38:28.470308+00:00
+50947421,"NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",https://github.com/jonathanmuller/NoModem,64,12,2026-12-18T07:38:28.470308+00:00
+50936183,Bill C-22's passage is a generational mistake,https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake,1445,397,2026-12-18T07:38:28.470308+00:00
+50947831,The Hacker News Field Sabotage Manual,https://ajaychavda.com/blog/hacker-news-field-sabotage-manual,21,4,2026-12-18T07:38:28.470308+00:00
+50947359,Open-source ~30 MB Go alternative to OpenAI Skydive,https://github.com/web-casa/divemakeup,43,19,2026-12-18T07:38:28.470308+00:00
+50931799,"Gmail ""Send as"" for third-party accounts is staying",https://support.google.com/mail/answer/17101213?hl=en,243,99,2026-12-18T07:38:28.470308+00:00
+50936753,Goodbye Electron: Native desktop and web on Rune,https://opencode.ai/changelog/v2.6.0,900,521,2026-12-18T07:38:28.470308+00:00
+50924121,Internet Friends,https://xkcd.com/3338/,2547,530,2026-12-18T07:38:28.470308+00:00
+50942394,Keycloak authentication bypass/account takeover vulnerability,https://nvd.nist.gov/vuln/detail/cve-2026-127227,347,101,2026-12-18T07:38:28.470308+00:00
+50946331,Formally Verifying Signal's Security at the Machine-Code Level,https://arxiv.org/abs/2612.26424,63,18,2026-12-18T07:38:28.470308+00:00
+50945279,Mathocalypse Tracker,https://defensesindepth.bio/mathocalypse-tracker/,130,92,2026-12-18T07:38:28.470308+00:00
+50939439,"1Password autofill leaked name, email and partial card numbers",https://www.terra.security/blog/1leak-1password-autofill-leak,437,213,2026-12-18T07:38:28.470308+00:00
+50942178,"Magnolia, a free post-quantum CA operated in Europe",https://blog.magnolia-ca.eu/hello/,267,39,2026-12-18T07:38:28.470308+00:00
+50930817,Unshredding the Epstein Files,https://thijs.net/posts/epstein-files-unshredded,600,226,2026-12-18T07:38:28.470308+00:00
+50938868,Claude Conjectures,https://www.anthropic.com/conjectures,564,332,2026-12-18T07:38:28.470308+00:00
+50946994,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,https://www.gr.inc/releases/relic,26,11,2026-12-18T07:38:28.470308+00:00
+50946561,My first hardware project in Shenzhen,https://livingmechanisms.com/blog/piaf-in-shenzhen/,27,3,2026-12-18T07:38:28.470308+00:00
+50946046,"GCC, Clang and Rust string sorting is quadratically slow",https://github.com/tczajka/slow-sort,39,14,2026-12-18T07:38:28.470308+00:00
+50934614,UK House of Lords to be scrapped in Burnham's 10-year plan,https://www.bbc.co.uk/news/live/c6n4e8gd77yrt,338,361,2026-12-18T07:38:28.470308+00:00
+50945268,Π1: Expanding the Horizon of Physical Autonomy,https://www.pi.website/blog/pi1,94,27,2026-12-18T07:38:28.470308+00:00
+50935913,BX3D Engine for NES,https://www.bxfoundry.com/bx3d/,177,27,2026-12-18T07:38:28.470308+00:00
+50925154,Own Your Phone,https://www.ownyourphone.org/,1797,513,2026-12-18T07:38:28.470308+00:00
+50928360,Google Search now forcing login after 30 results,https://www.seroundtable.com/google-search-login-30-results-42783.html,468,265,2026-12-18T07:38:28.470308+00:00
+50936177,Ask HN: Google disabled my company's billing mail out of the blue,item?id=50936177,689,271,2026-12-18T07:38:28.470308+00:00
+50926093,Evolving a Coding Font for Astigmatism,https://healeycodes.com/evolving-a-coding-font-for-astigmatism,220,57,2026-12-18T07:38:28.470308+00:00
+50942629,Sprites (YC W22) is hiring an AI harness engineer in San Francisco,https://www.workatastartup.com/jobs/131519,0,0,2026-12-18T07:38:28.470308+00:00
+50940786,Mojo v1.3.0,https://mojolang.org/releases/v1.3.0/,138,48,2026-12-18T07:38:28.470308+00:00
+50927911,Superconductivity in high-pressure hydrides confirmed near the ice point,https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides,130,97,2026-12-18T07:38:28.470308+00:00
+50938897,Go 1.28 Release Candidate is released,https://go.dev/doc/go1.28,198,78,2026-12-18T07:38:28.470308+00:00
