@@ -41939,3 +41939,33 @@ story_id,title,link,points,comments,scraped_at
 51018215,Can decoding dog DNA explain how genes influence personality?,https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality,19,11,2026-12-23T06:58:19.094973+00:00
 51014069,BOOX Picco,https://shop.boox.com/products/picco,118,80,2026-12-23T06:58:19.094973+00:00
 50991945,Next.js now supports Go route handlers,https://nextjs.org/docs/app/api-reference/file-conventions/route-go,43,11,2026-12-23T06:58:19.094973+00:00
+51022690,Undocumented Hacker News Features,https://github.com/minimaxir/hacker-news-undocumented,121,47,2026-12-23T14:41:18.794478+00:00
+51019938,Tell HN: Claude Is Stopping My Everything,item?id=51019938,916,345,2026-12-23T14:41:18.794478+00:00
+51022963,Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB,https://github.com/erfanzar/inferrex,37,6,2026-12-23T14:41:18.794478+00:00
+51022760,The Great AI Freakout Is Coming,https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/,54,42,2026-12-23T14:41:18.794478+00:00
+51019176,Moonshot Kimi 3.2 Flash,https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart,285,89,2026-12-23T14:41:18.794478+00:00
+51022222,Companies Race to Make Their Cochlear Implants Invisible,https://spectrum.ieee.org/fully-implantable-cochlear-implant-device,27,7,2026-12-23T14:41:18.794478+00:00
+51020354,"Ask HN: Will ""AI Safety and Guardrails"" ultimately lead us to a dystopia?",item?id=51020354,282,188,2026-12-23T14:41:18.794478+00:00
+51018472,UTM 5 brings snapshots and disposable VMs to Apple Virtualization,https://github.com/utmapp/UTM/releases/tag/v5.0.8,280,27,2026-12-23T14:41:18.794478+00:00
+51022194,The UK Web Archive: continuing our work behind the scenes,https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes,31,2,2026-12-23T14:41:18.794478+00:00
+51019482,Baldur's Gate II,https://www.filfre.net/2026/12/baldurs-gate-ii/,193,78,2026-12-23T14:41:18.794478+00:00
+51022452,Making sense of Anthropic's crypto dump,https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/,25,2,2026-12-23T14:41:18.794478+00:00
+51021542,Ask HN: What is your experience with DeepSeek harness?,item?id=51021542,76,60,2026-12-23T14:41:18.794478+00:00
+51022703,Claude 5.6 kills guaranteed JSON outputs and bills you when it fails,https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html,70,19,2026-12-23T14:41:18.794478+00:00
+51019777,Microsoft's 1.4B Buildings,https://tech.marksblogg.com/ms-buildings-2026-11.html,129,24,2026-12-23T14:41:18.794478+00:00
+51021826,Show HN: Cubicles,https://karimmaassen.com/cubicles/,27,16,2026-12-23T14:41:18.794478+00:00
+51016411,Cloudflare's Responsible AI page stops saying they don't train LLMs on your data,item?id=51016411,667,75,2026-12-23T14:41:18.794478+00:00
+51002059,Learn You Galois Fields for Great Good,https://xorvoid.com/galois_fields_for_great_good_00.html,47,0,2026-12-23T14:41:18.794478+00:00
+51019417,Using GitHub from IPv6-only hosts,https://bitblueten.de/posts/2026-01-24-github-ipv6/,119,54,2026-12-23T14:41:18.794478+00:00
+51014479,Mistral launching new Max-Tier: $1.8k in Vibe usage,https://mistral.ai/pricing/,386,109,2026-12-23T14:41:18.794478+00:00
+51023248,What Claude 3D Builds produces,https://compilecad.com/claude-3d-builds,5,1,2026-12-23T14:41:18.794478+00:00
+50990518,"Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/,46,3,2026-12-23T14:41:18.794478+00:00
+51020661,The PhD System in Mathematics,https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/,98,49,2026-12-23T14:41:18.794478+00:00
+51019239,Targeted model compression leads to compute multipliers,https://www.doubleai.com/research/compression-and-mechanistic-intervention,88,19,2026-12-23T14:41:18.794478+00:00
+51021960,Building a Flying Whale,https://uzupan.com/projects/flying-whale/,17,6,2026-12-23T14:41:18.794478+00:00
+51012156,Starship Caught,https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt,1586,855,2026-12-23T14:41:18.794478+00:00
+51021098,How the Clipboard Works (2022),https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/,43,7,2026-12-23T14:41:18.794478+00:00
+51007158,Show HN: A benchmark for Libc string/memory functions,https://github.com/ClickHouse/libcBench,39,2,2026-12-23T14:41:18.794478+00:00
+51004801,WebAssembly components define a canonical ABI for cross-language values,https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md,79,14,2026-12-23T14:41:18.794478+00:00
+51008888,Tell HN: Upvote interesting stories on /newest,item?id=51008888,952,110,2026-12-23T14:41:18.794478+00:00
+51008513,Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth,https://random.earth/,59,14,2026-12-23T14:41:18.794478+00:00
