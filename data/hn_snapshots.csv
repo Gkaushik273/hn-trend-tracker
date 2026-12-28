@@ -42569,3 +42569,33 @@ story_id,title,link,points,comments,scraped_at
 51036952,DotMatrix: A coding font struck dot by dot,https://gissio.github.io/font_DotMatrix/,9,2,2026-12-28T07:15:59.418248+00:00
 51080516,How to make atomically precise materials,https://playground.thrice.me/mbe/,21,4,2026-12-28T07:15:59.418248+00:00
 51079145,Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10,https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/,53,2,2026-12-28T07:15:59.418248+00:00
+51090336,Claymation with Three.js,https://github.com/fournarin/claymation,132,27,2026-12-28T18:00:24.372741+00:00
+51087429,OpenSSH 10.7,https://www.openssh.org/releasenotes.html,345,82,2026-12-28T18:00:24.372741+00:00
+51086990,A SpaceX Odyssey: Hacking the Starlink User Terminal,https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/,158,21,2026-12-28T18:00:24.372741+00:00
+51090466,Major Breach of Ansible's Official Registry,https://lava.security/blog/ansible-galaxy-compromise,22,3,2026-12-28T18:00:24.372741+00:00
+51086611,Anthropic is stealing researchers' work and banning their accounts?,https://twitter.com/centendwiz/status/2137249654743941211,1060,325,2026-12-28T18:00:24.372741+00:00
+51036649,A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test,https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html,98,43,2026-12-28T18:00:24.372741+00:00
+51089303,Magic the Gathering and D&D staff have unionized,https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory,178,61,2026-12-28T18:00:24.372741+00:00
+51089265,QBasically,https://www.qbasically.com/,74,24,2026-12-28T18:00:24.372741+00:00
+51081074,Writing Leads to Thinking,https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/,711,171,2026-12-28T18:00:24.372741+00:00
+51086720,FastAPI now supports MCP (powered by FastMCP),https://fastapi.tiangolo.com/tutorial/mcp/,117,32,2026-12-28T18:00:24.372741+00:00
+51080048,M4 Max on Linux: up to 2.8× the battery life,https://axxzywastaken.github.io/aurora-feed/,708,342,2026-12-28T18:00:24.372741+00:00
+51084326,U.S. has launched military strike on Cuba,https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military,812,844,2026-12-28T18:00:24.372741+00:00
+51055323,Show HN: Outfit – Portable Ruby for Computers and Smartphones,https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/,21,2,2026-12-28T18:00:24.372741+00:00
+51084462,NetHack 5.0.1,https://www.nethack.org/common/index.html,169,52,2026-12-28T18:00:24.372741+00:00
+51084032,Joining Thinking Machines,https://www.andyrdt.com/posts/joining-thinking-machines,159,56,2026-12-28T18:00:24.372741+00:00
+51085572,"Scientists found the missing nutrients bees need, boosting colonies up to 15x",https://www.sciencedaily.com/releases/2026/12/261220203223.htm,295,88,2026-12-28T18:00:24.372741+00:00
+51086663,SomebodyGPT – Humans Replace AI,https://somebodygpt.com/,319,152,2026-12-28T18:00:24.372741+00:00
+51063422,"Neural nets, fluids and splats on a 1988 console [video]",https://twitter.com/gandamu_ml/status/2136341459129565560,35,5,2026-12-28T18:00:24.372741+00:00
+51054311,Fsend – Computer-to-computer file transfer,https://github.com/polius/fsend,62,37,2026-12-28T18:00:24.372741+00:00
+51090817,Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba,https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w,24,8,2026-12-28T18:00:24.372741+00:00
+51081476,University of Arizona Systems Down After Cybersecurity Incident,https://it.arizona.edu/incident,206,21,2026-12-28T18:00:24.372741+00:00
+51087392,Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account,https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g,22,1,2026-12-28T18:00:24.372741+00:00
+51080837,Anthropic engineer confirms putting a trojan in Claude Desktop,https://twitter.com/addyosmani/status/2137276318526148657,2298,647,2026-12-28T18:00:24.372741+00:00
+51085152,Exploring CPU Caches,https://david.alvarezrosa.com/posts/exploring-cpu-caches/,58,10,2026-12-28T18:00:24.372741+00:00
+51080177,Ask HN: What are you building in your Christmas holidays?,item?id=51080177,218,568,2026-12-28T18:00:24.372741+00:00
+51079885,Unbricking a Fiio Echo Mini,https://anarc.at/blog/2026-12-26-fiio-unbrick/,13,3,2026-12-28T18:00:24.372741+00:00
+51079983,"Ansible Galaxy down over 24 hours, no ETA for recovery",https://status.ansible.community,214,86,2026-12-28T18:00:24.372741+00:00
+51075712,JSON Huang: an algorithm for parsing JSON on GPUs,http://chunkofcoal.com/posts/gpu-json/,637,108,2026-12-28T18:00:24.372741+00:00
+51041372,Using Codex for echolocation on a Pixel 8,https://corlin.io/echo-orbit,81,16,2026-12-28T18:00:24.372741+00:00
+51085372,I Give Up on Games,https://ivysly.com/blog/i-give-up-on-games,406,385,2026-12-28T18:00:24.372741+00:00
